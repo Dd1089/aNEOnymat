@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A-NEO-nymus</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="controls">
+            <div class="header-placeholder"></div>
+            <h1>A-NEO-nymus</h1>
+            <div class="file-buttons">
+                <input type="file" id="importFileInput" accept=".json" style="display: none;">
+                <button id="fileButton">📤 Importer .json</button>
+            </div>
+        </div>
+
+        <div class="panels">
+            <div class="panel original-text-panel">
+                <button id="originalTextHeader" disabled>📝 Texte Original</button>
+                <textarea id="inputText" placeholder="Collez votre texte ici pour commencer..."></textarea>
+            </div>
+            <div class="panel key-panel-container">
+                <button id="detectGenerateBtn">Détecter les Sujets</button>
+                <div class="key-panel-content">
+                    <div class="key-column">
+                        <textarea id="subjectsTextarea" placeholder="Les sujets détectés..."></textarea>
+                    </div>
+                    <div class="key-column">
+                        <textarea id="anonymesTextarea" placeholder="Les anonymes générés..."></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="panel result-panel">
+                <button id="anonymizeToggleBtn">Anonymiser</button>
+                <button id="copyButton">📋 Copier</button>
+                <textarea id="outputText" placeholder="Le résultat..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
